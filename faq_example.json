@@ -1,0 +1,15 @@
+{
+    "hours": "We are open Monday to Saturday, 9 AM to 6 PM IST.",
+    "location": "We are based in Tamil Nadu, India. We serve clients globally.",
+    "pricing": "Our pricing depends on your project scope. Chatbots start from ₹5,000. Custom AI systems from ₹15,000. Please share your requirements for a precise quote.",
+    "services": "We offer AI chatbots, web scraping, lead generation systems, document automation, and custom Python development.",
+    "contact": "Reach us at soorya@vaixus.tech or WhatsApp at this number.",
+    "turnaround": "Most projects are delivered in 3 to 7 business days depending on complexity.",
+    "payment": "We accept bank transfer, UPI, and PayPal for international clients.",
+    "refund": "We offer unlimited revisions until you are satisfied. Refunds are handled on a case by case basis.",
+    "portfolio": "View our work at github.com/sooryasv and vaixus.tech",
+    "technology": "We work with Python, AI and ML, LangChain, FastAPI, WhatsApp API, and automation frameworks.",
+    "maintenance": "Yes, we provide ongoing support and maintenance plans after delivery.",
+    "demo": "We can do a live demo of any of our systems before you commit. Just ask!"
+  }
+  
